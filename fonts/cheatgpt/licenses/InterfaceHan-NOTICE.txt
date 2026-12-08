@@ -1,0 +1,5 @@
+CheatGPT Interface Han is distributed under Creative Commons Attribution-ShareAlike 3.0 Unported.
+Stroke diagrams: Copyright Ulrich Apel and the KanjiVG contributors. https://kanjivg.tagaini.net/
+Character structure reference: CJKVI Database, based on CHISE IDS. https://github.com/cjkvi/cjkvi-ids
+Adaptations: individual character compositions, redrawn radicals, new stroke outlines, optical weights and in-game metrics.
+License: https://creativecommons.org/licenses/by-sa/3.0/

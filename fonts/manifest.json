@@ -1,0 +1,50 @@
+{
+  "format": "raw-ttf",
+  "files": [
+    {
+      "path": "fonts/Minecraftia.ttf",
+      "bytes": 70324,
+      "sha256": "77ae73eff9da35236d99948eaa5db52cd2358829ca639f3adc69cffa7ca0d3cf"
+    },
+    {
+      "path": "fonts/Monaco.ttf",
+      "bytes": 13496,
+      "sha256": "f291dfaf69c3dc0d72edcee48165762e77570d2927ef764374b3c75e21c2e9b2"
+    },
+    {
+      "path": "fonts/SoftRoundCJK.ttf",
+      "bytes": 6168744,
+      "sha256": "9ae2e30025850ad09a55fa36a6356b0cb31e7dd8ae1b012c255c7838f5f69a75"
+    },
+    {
+      "path": "fonts/cheatgpt/han.ttf",
+      "bytes": 1851956,
+      "sha256": "9a434431dabd7d787627b614b30846c3d41813cdea60cfc6e52ed6f9004ce563"
+    },
+    {
+      "path": "fonts/cheatgpt/heading.ttf",
+      "bytes": 65336,
+      "sha256": "410fd69a8c27134742c89ac00fbe13ea3a607f4bbad70a4ab75bb99f9582555b"
+    },
+    {
+      "path": "fonts/cheatgpt/interface.ttf",
+      "bytes": 63300,
+      "sha256": "3d2679fde9d2640b32615f865fc894174993dcf26e209e240a74222f125b05fc"
+    },
+    {
+      "path": "fonts/cheatgpt/numeric.ttf",
+      "bytes": 191552,
+      "sha256": "aa951822fcd524e59156e09eabb0607fc931a9591786574b7289678df29579bc"
+    },
+    {
+      "path": "fonts/cheatgpt/open_sans.ttf",
+      "bytes": 217360,
+      "sha256": "e64e508b2aa2880f907e470c4550980ec4c0694d103a43f36150ac3f93189bee"
+    },
+    {
+      "path": "fonts/zekton_rg.ttf",
+      "bytes": 67316,
+      "sha256": "70c39d91fa583a2f452ee067a66640c9dce36813fea4fa235e278272ae26b9fb"
+    }
+  ]
+}

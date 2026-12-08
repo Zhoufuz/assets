@@ -1,6 +1,6 @@
 # CheatGPT assets
 
-Public static resources for `Zhoufuz/CheatGPT`; no executable remote scripts.
+Public static resources for `Zhoufuz/CheatGPT` and `Zhoufuz/xf.gg`; no executable remote scripts.
 
 ## Find resources
 
@@ -9,6 +9,7 @@ Public static resources for `Zhoufuz/CheatGPT`; no executable remote scripts.
 - `cheatgpt/v1/kill-effect/valorant/collections/<collection>/manifest.json`: six stages, 30 FPS frame rectangles, durations and paired sound descriptors.
 - `cheatgpt/v1/kill-effect/battlefield1/`: supplied Battlefield skull and kill sound.
 - `cheatgpt/v1/fonts/`, `hitsounds/`, `icons/`: shared GUI resources.
+- `fonts/`: raw TTF files for Roblox GUI/ESP fonts, with checksums in `fonts/manifest.json`.
 
 ## Valorant collections
 
@@ -23,7 +24,7 @@ The three combined source videos were supplied in `VL.zip`. Source hashes and 30
 
 ## Encoding and compatibility
 
-Every resource is a raw LZMA2 stream with a 1 MiB dictionary. PNGs use LZMA2 uncompressed blocks because PNG already compresses its image data; this avoids expensive redundant Lua decoding. Audio/fonts use compressed LZMA2 blocks. Both packed and decoded sizes/checksums are verified by the client, which pins a full Git commit and caches decoded files locally.
+Binary resources under `cheatgpt/v1/` are raw LZMA2 streams with a 1 MiB dictionary. PNGs use LZMA2 uncompressed blocks because PNG already compresses its image data; this avoids expensive redundant Lua decoding. Audio/fonts use compressed LZMA2 blocks. Both packed and decoded sizes/checksums are verified by the client, which pins a full Git commit and caches decoded files locally. The separate `fonts/` directory contains uncompressed TTF files for Roblox's font registration API.
 
 Each stage uses one immutable atlas during playback. While Valorant Kill Effect is enabled, the client preloads all six atlas/sound pairs for each collection with at most two concurrent registration jobs. Existing decoded cache files are validated and reused; only missing or invalid files are downloaded. Per-collection registered URIs and sound objects remain reusable across selection changes and respawns.
 
